@@ -1,59 +1,46 @@
-# DigitalBankingWeb
+# 💻 Digital Banking - Frontend (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.1.
+Ce projet est la partie **frontend** de l'application **Digital Banking**, développée avec **Angular**.  
+Il permet aux utilisateurs de visualiser et gérer des comptes bancaires (clients, opérations, etc.).
 
-## Development server
+## 🚀 Fonctionnalités principales
 
-To start a local development server, run:
+- Authentification JWT avec garde de route (`AuthGuard`)
+- Liste des clients
+- Détail des comptes (débit, crédit, virement)
+- Interface responsive (Angular Material ou Bootstrap)
+- Appels HTTP sécurisés via un `HttpInterceptor`
 
-```bash
-ng serve
-```
+## 🛠️ Technologies
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Angular 
+- TypeScript
+- RxJS
+- Angular Router
+- Angular Forms
+- Vite (pour le build rapide, optionnel)
 
-## Code scaffolding
+## ▶️ Lancement du projet
+<table>
+<tr>
+<th><img src="image/login.png"></th>
+<th><img src="image/customers.png"></th>
+<th><img src="image/customer-accounts.png"></th>
+</tr>
+<tr>
+<td><img src="image/Account%20Operations.png"></td>
+<td><img src="image/new-customer.png"></td>
+<td><img src="image/img.png"></td>
+</tr>
+</table>
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🧪 Tests
 
-```bash
-ng generate component component-name
-```
+http://localhost:8087/
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+# 👤 Auteur
+### Abdelwafi Laaouissi
 
-```bash
-ng generate --help
-```
+📧 Laaouissi.f@gmail.com
 
-## Building
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
